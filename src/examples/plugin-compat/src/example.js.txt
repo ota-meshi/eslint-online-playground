@@ -1,0 +1,4 @@
+export async function loadProfile() {
+  const response = await fetch("/profile");
+  return response.json();
+}

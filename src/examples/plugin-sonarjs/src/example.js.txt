@@ -1,0 +1,7 @@
+export function shippingCost(isExpress) {
+  if (isExpress) {
+    return 10;
+  } else {
+    return 10;
+  }
+}

@@ -1,0 +1,8 @@
+import ecmascriptCompat from "eslint-plugin-ecmascript-compat";
+
+export default [
+  {
+    plugins: { "ecmascript-compat": ecmascriptCompat },
+    rules: { "ecmascript-compat/compat": "error" },
+  },
+];
